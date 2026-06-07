@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-gold: #C2A378;
+  --color-gold-hover: #b29368;
+  --color-dark-bg: #0A0A0C;
+  --color-dark-card: #1A1A1F;
+  --color-dark-subcard: #131318;
+  --color-dark-panel: #0F0F12;
+  --color-dark-border: #2D2D35;
+  --color-muted-text: #707078;
+  --color-dim-text: #505058;
+}
+
+body {
+  background-color: #0A0A0C;
+  color: #E0E0E0;
+  font-family: var(--font-serif);
+}
+
+/* Custom scrollbars for the dark sophisticated theme */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2D2D35;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C2A378;
+}
