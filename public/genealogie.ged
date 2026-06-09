@@ -1,0 +1,252 @@
+0 HEAD
+1 CHAR UTF-8
+1 SUBM @SUBM1@
+0 @SUBM1@ SUBM
+1 NAME Archiviste Impérial
+0 @I1@ INDI
+1 NAME Napoléon /Bonaparte/
+2 GIVN Napoléon
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 15 AUG 1769
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 5 MAY 1821
+2 PLAC Longwood House, Sainte-Hélène
+1 FAMS @F1@
+1 FAMS @F2@
+1 FAMC @F3@
+0 @I2@ INDI
+1 NAME Joséphine /de Beauharnais/
+2 GIVN Joséphine
+2 SURN de Beauharnais
+1 SEX F
+1 BIRT
+2 DATE 23 JUN 1763
+2 PLAC Les Trois-Îlets, Martinique
+1 DEAT
+2 DATE 29 MAY 1814
+2 PLAC Rueil-Malmaison, France
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Marie-Louise /d'Autriche/
+2 GIVN Marie-Louise
+2 SURN d'Autriche
+1 SEX F
+1 BIRT
+2 DATE 12 DEC 1791
+2 PLAC Vienne, Autriche
+1 DEAT
+2 DATE 17 DEC 1847
+2 PLAC Parme, Italie
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Napoléon II /Bonaparte/
+2 GIVN Napoléon II
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1811
+2 PLAC Palais des Tuileries, Paris, France
+1 DEAT
+2 DATE 22 JUL 1832
+2 PLAC Palais de Schönbrunn, Vienne, Autriche
+1 FAMC @F2@
+0 @I5@ INDI
+1 NAME Carlo /Bonaparte/
+2 GIVN Carlo
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 27 MAR 1746
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 24 FEB 1785
+2 PLAC Montpellier, France
+1 FAMS @F3@
+1 FAMC @F4@
+0 @I6@ INDI
+1 NAME Letizia /Ramolino/
+2 GIVN Letizia
+2 SURN Ramolino
+1 SEX F
+1 BIRT
+2 DATE 24 AUG 1750
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 2 FEB 1836
+2 PLAC Rome, Italie
+1 FAMS @F3@
+1 FAMC @F5@
+0 @I7@ INDI
+1 NAME Giuseppe Maria /Buonaparte/
+2 GIVN Giuseppe Maria
+2 SURN Buonaparte
+1 SEX M
+1 BIRT
+2 DATE 31 MAY 1713
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 13 DEC 1763
+2 PLAC Ajaccio, Corse
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Maria Saveria /Paravicini/
+2 GIVN Maria Saveria
+2 SURN Paravicini
+1 SEX F
+1 BIRT
+2 DATE 7 SEP 1715
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 1750
+2 PLAC Ajaccio, Corse
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Giovanni Geronimo /Ramolino/
+2 GIVN Giovanni Geronimo
+2 SURN Ramolino
+1 SEX M
+1 BIRT
+2 DATE 13 APR 1723
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 1755
+2 PLAC Ajaccio, Corse
+1 FAMS @F5@
+0 @I10@ INDI
+1 NAME Angela Maria /Pietrasanta/
+2 GIVN Angela Maria
+2 SURN Pietrasanta
+1 SEX F
+1 BIRT
+2 DATE 1725
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 1790
+2 PLAC Ajaccio, Corse
+1 FAMS @F5@
+0 @I11@ INDI
+1 NAME Sebastiano Nicola /Buonaparte/
+2 GIVN Sebastiano Nicola
+2 SURN Buonaparte
+1 SEX M
+1 BIRT
+2 DATE 29 SEP 1683
+2 PLAC Ajaccio, Corse
+1 DEAT
+2 DATE 24 NOV 1760
+2 PLAC Ajaccio, Corse
+1 FAMS @F6@
+0 @I12@ INDI
+1 NAME Maria Anna /Tusoli/
+2 GIVN Maria Anna
+2 SURN Tusoli
+1 SEX F
+1 BIRT
+2 DATE 1690
+2 PLAC Bocognano, Corse
+1 DEAT
+2 DATE 17 SEP 1760
+2 PLAC Ajaccio, Corse
+1 FAMS @F6@
+0 @I13@ INDI
+1 NAME Joseph /Bonaparte/
+2 GIVN Joseph
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 7 JAN 1768
+2 PLAC Corte, Corse, France
+1 DEAT
+2 DATE 28 JUL 1844
+2 PLAC Florence, Italie
+1 FAMC @F3@
+0 @I14@ INDI
+1 NAME Louis /Bonaparte/
+2 GIVN Louis
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 2 SEP 1778
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 25 JUL 1846
+2 PLAC Livourne, Italie
+1 FAMC @F3@
+1 FAMS @F7@
+0 @I15@ INDI
+1 NAME Hortense /de Beauharnais/
+2 GIVN Hortense
+2 SURN de Beauharnais
+1 SEX F
+1 BIRT
+2 DATE 10 APR 1783
+2 PLAC Paris, France
+1 DEAT
+2 DATE 5 OCT 1837
+2 PLAC Arenenberg, Suisse
+1 FAMS @F7@
+0 @I16@ INDI
+1 NAME Napoléon III /Bonaparte/
+2 GIVN Napoléon III
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 20 APR 1808
+2 PLAC Paris, France
+1 DEAT
+2 DATE 9 JAN 1873
+2 PLAC Chislehurst, Kent, Angleterre
+1 FAMC @F7@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 MARR
+2 DATE 9 MAR 1796
+2 PLAC Paris, France
+0 @F2@ FAM
+1 HUSB @I1@
+1 WIFE @I3@
+1 CHIL @I4@
+1 MARR
+2 DATE 2 APR 1810
+2 PLAC Paris, France
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I13@
+1 CHIL @I1@
+1 CHIL @I14@
+1 MARR
+2 DATE 2 JUN 1764
+2 PLAC Ajaccio, Corse
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I5@
+1 MARR
+2 DATE 5 MAR 1743
+2 PLAC Ajaccio, Corse
+0 @F5@ FAM
+1 HUSB @I9@
+1 WIFE @I10@
+1 CHIL @I6@
+1 MARR
+2 DATE 1748
+2 PLAC Ajaccio, Corse
+0 @F6@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I7@
+1 MARR
+2 DATE 17 DEC 1708
+2 PLAC Ajaccio, Corse
+0 @F7@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I16@
+1 MARR
+2 DATE 4 JAN 1802
+2 PLAC Paris, France

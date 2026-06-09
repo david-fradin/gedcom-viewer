@@ -1,6 +1,6 @@
 {
   "name": "Visualisateur d'Arbre Généalogique GEDCOM",
-  "description": "Visualisez des arbres généalogiques à partir de fichiers GEDCOM avec une vue interactive sur 4 générations, outil de recherche, zoom et détails des individus.",
+  "description": "Visualisez des arbres généalogiques à partir de fichiers GEDCOM avec une vue interactive, outil de recherche, zoom et détails des individus.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -212,6 +212,66 @@ export const GEDCOM_SAMPLES: Sample[] = [
 2 DATE 9 JAN 1873
 2 PLAC Chislehurst, Kent, Angleterre
 1 FAMC @F7@
+0 @I17@ INDI
+1 NAME Lucien /Bonaparte/
+2 GIVN Lucien
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1775
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 29 JUN 1840
+2 PLAC Viterbo, Italie
+1 FAMC @F3@
+0 @I18@ INDI
+1 NAME Jérôme /Bonaparte/
+2 GIVN Jérôme
+2 SURN Bonaparte
+1 SEX M
+1 BIRT
+2 DATE 15 NOV 1784
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 24 JUN 1860
+2 PLAC Vilgénis, France
+1 FAMC @F3@
+0 @I19@ INDI
+1 NAME Elisa /Bonaparte/
+2 GIVN Elisa
+2 SURN Bonaparte
+1 SEX F
+1 BIRT
+2 DATE 3 JAN 1777
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 7 AUG 1820
+2 PLAC Trieste, Italie
+1 FAMC @F3@
+0 @I20@ INDI
+1 NAME Pauline /Bonaparte/
+2 GIVN Pauline
+2 SURN Bonaparte
+1 SEX F
+1 BIRT
+2 DATE 20 OCT 1780
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 9 JUN 1825
+2 PLAC Florence, Italie
+1 FAMC @F3@
+0 @I21@ INDI
+1 NAME Caroline /Bonaparte/
+2 GIVN Caroline
+2 SURN Bonaparte
+1 SEX F
+1 BIRT
+2 DATE 25 MAR 1782
+2 PLAC Ajaccio, Corse, France
+1 DEAT
+2 DATE 18 MAY 1839
+2 PLAC Florence, Italie
+1 FAMC @F3@
 0 @F1@ FAM
 1 HUSB @I1@
 1 WIFE @I2@
@@ -230,7 +290,12 @@ export const GEDCOM_SAMPLES: Sample[] = [
 1 WIFE @I6@
 1 CHIL @I13@
 1 CHIL @I1@
+1 CHIL @I17@
+1 CHIL @I19@
 1 CHIL @I14@
+1 CHIL @I20@
+1 CHIL @I21@
+1 CHIL @I18@
 1 MARR
 2 DATE 2 JUN 1764
 2 PLAC Ajaccio, Corse
@@ -309,6 +374,9 @@ export const GEDCOM_SAMPLES: Sample[] = [
 1 FAMS @F202@
 1 FAMS @F203@
 1 FAMS @F204@
+1 FAMS @F205@
+1 FAMS @F206@
+1 FAMS @F207@
 0 @I204@ INDI
 1 NAME Catherine /of Aragon/
 2 GIVN Catherine
@@ -422,6 +490,60 @@ export const GEDCOM_SAMPLES: Sample[] = [
 1 MARR
 2 DATE 30 MAY 1536
 2 PLAC Palais de Whitehall, Londres, Angleterre
+0 @I211@ INDI
+1 NAME Anne /de Clèves/
+2 GIVN Anne
+2 SURN de Clèves
+1 SEX F
+1 BIRT
+2 DATE 22 SEP 1515
+2 PLAC Düsseldorf
+1 DEAT
+2 DATE 16 JUL 1557
+2 PLAC Chelsea, Londres, Angleterre
+1 FAMS @F205@
+0 @I212@ INDI
+1 NAME Catherine /Howard/
+2 GIVN Catherine
+2 SURN Howard
+1 SEX F
+1 BIRT
+2 DATE 1523
+2 PLAC Londres, Angleterre
+1 DEAT
+2 DATE 13 FEB 1542
+2 PLAC Tour de Londres, Angleterre
+1 FAMS @F206@
+0 @I213@ INDI
+1 NAME Catherine /Parr/
+2 GIVN Catherine
+2 SURN Parr
+1 SEX F
+1 BIRT
+2 DATE 1512
+2 PLAC Londres, Angleterre
+1 DEAT
+2 DATE 5 SEP 1548
+2 PLAC Sudeley Castle, Gloucestershire, Angleterre
+1 FAMS @F207@
+0 @F205@ FAM
+1 HUSB @I203@
+1 WIFE @I211@
+1 MARR
+2 DATE 6 JAN 1540
+2 PLAC Palais de Placentia, Greenwich, Angleterre
+0 @F206@ FAM
+1 HUSB @I203@
+1 WIFE @I212@
+1 MARR
+2 DATE 28 JUL 1540
+2 PLAC Palais d'Oatlands, Surrey, Angleterre
+0 @F207@ FAM
+1 HUSB @I203@
+1 WIFE @I213@
+1 MARR
+2 DATE 12 JUL 1543
+2 PLAC Palais de Hampton Court, Londres, Angleterre
 `,
   },
   {

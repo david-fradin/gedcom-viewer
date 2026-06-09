@@ -548,8 +548,26 @@ export default function GenealogyTree({
     };
   }, [scale, scrollX, scrollY]);
 
-  const zoomIn = () => setScale((prev) => Math.min(prev * 1.15, 2.5));
-  const zoomOut = () => setScale((prev) => Math.max(prev * 0.85, 0.25));
+  const handleZoom = (factor: number) => {
+    setScale((prevScale) => {
+      const newScale = Math.max(0.25, Math.min(prevScale * factor, 2.5));
+      if (newScale === prevScale) return prevScale;
+
+      const w = dimensions.width || (containerRef.current ? containerRef.current.getBoundingClientRect().width : 0) || window.innerWidth;
+      const h = dimensions.height || (containerRef.current ? containerRef.current.getBoundingClientRect().height : 0) || window.innerHeight;
+
+      const centerX = w / 2;
+      const centerY = h / 2;
+
+      setScrollX((prevX) => centerX - ((centerX - prevX) / prevScale) * newScale);
+      setScrollY((prevY) => centerY - ((centerY - prevY) / prevScale) * newScale);
+
+      return newScale;
+    });
+  };
+
+  const zoomIn = () => handleZoom(1.15);
+  const zoomOut = () => handleZoom(0.85);
 
   const resetZoom = () => {
     setScale(0.72);
@@ -599,7 +617,7 @@ export default function GenealogyTree({
   return (
     <div className="flex-1 relative bg-dark-bg flex flex-col overflow-hidden font-serif animate-in fade-in" id="genealogy-tree-container">
       {/* Zoom / Pan Navigation Float Controls */}
-      <div className="absolute top-4 left-4 z-10 flex flex-col space-y-2 bg-dark-panel/90 backdrop-blur-md p-2 rounded border border-dark-border shadow-2xl animate-in fade-in duration-300" id="tree-toolbar">
+      <div className="absolute top-4 right-4 z-10 flex flex-row items-center space-x-2 bg-dark-panel/90 backdrop-blur-md p-1.5 rounded-md border border-dark-border shadow-2xl animate-in fade-in duration-300" id="tree-toolbar">
         <button
           onClick={zoomIn}
           className="p-1.5 hover:bg-dark-card rounded text-gold hover:text-white transition-colors cursor-pointer flex items-center justify-center"
@@ -614,14 +632,8 @@ export default function GenealogyTree({
         >
           <Minus className="h-4 w-4" />
         </button>
-        <button
-          onClick={resetZoom}
-          className="p-1.5 hover:bg-dark-card rounded text-gold hover:text-white transition-colors cursor-pointer flex items-center justify-center"
-          title="Recadrer l'arbre"
-        >
-          <RotateCcw className="h-4 w-4" />
-        </button>
-        <div className="text-[9px] text-center text-gold/80 font-bold font-mono border-t border-dark-border pt-1">
+        <div className="h-4 w-[1px] bg-dark-border" />
+        <div className="text-[10px] text-gold/80 font-bold font-mono px-1">
           {Math.round(scale * 100)}%
         </div>
       </div>
@@ -637,10 +649,10 @@ export default function GenealogyTree({
         id="interactive-canvas"
       >
         <svg width="100%" height="100%" className="absolute inset-0" id="tree-svg-canvas">
-          {/* Subtle Grid Pattern in our warm gold theme */}
+          {/* Subtle Grid Pattern linked to the current theme */}
           <defs>
             <pattern id="dot-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <circle cx="2" cy="2" r="1.2" fill="#C2A378" opacity="0.08" />
+              <circle cx="2" cy="2" r="1.2" fill="var(--theme-accent)" opacity="0.1" />
             </pattern>
           </defs>
           <rect width="100%" height="100%" fill="url(#dot-grid)" />
@@ -654,7 +666,7 @@ export default function GenealogyTree({
                 id={line.id}
                 d={`M ${line.x1} ${line.y1} L ${line.x2} ${line.y2}`}
                 fill="none"
-                stroke={line.type === 'children-bracket' ? '#C2A378' : '#2D2D38'}
+                stroke={line.type === 'children-bracket' ? 'var(--theme-accent)' : 'var(--theme-border)'}
                 strokeWidth="1.8"
               />
             ))}
@@ -712,8 +724,8 @@ export default function GenealogyTree({
                       width={cardWidth}
                       height={cardHeight}
                       rx={6}
-                      fill="#121216"
-                      stroke="#222228"
+                      fill="var(--theme-subcard)"
+                      stroke="var(--theme-border)"
                       strokeWidth="1.5"
                       strokeDasharray="4 4"
                     />
@@ -722,7 +734,7 @@ export default function GenealogyTree({
                       y={y + cardHeight / 2}
                       textAnchor="middle"
                       alignmentBaseline="middle"
-                      fill="#4D4D54"
+                      fill="var(--theme-dim)"
                       className="font-sans font-medium text-[10px] uppercase tracking-[0.2em]"
                     >
                       {node.label} {node.sex === 'M' ? '♂' : '♀'}
@@ -770,10 +782,10 @@ export default function GenealogyTree({
                         isSelected
                           ? 'bg-dark-card border-gold border-l-gold scale-102 ring-1 ring-gold/40 shadow-2xl'
                           : ind.sex === 'M'
-                          ? 'bg-[#131318] hover:bg-dark-card border-dark-border border-l-blue-450 hover:border-gold/30'
+                          ? 'bg-dark-subcard hover:bg-dark-card border-dark-border border-l-sky-500 hover:border-gold/30'
                           : ind.sex === 'F'
-                          ? 'bg-[#131318] hover:bg-dark-card border-dark-border border-l-pink-450 hover:border-gold/30'
-                          : 'bg-[#131318] hover:bg-dark-card border-dark-border border-l-zinc-500 hover:border-gold/30'
+                          ? 'bg-dark-subcard hover:bg-dark-card border-dark-border border-l-rose-500 hover:border-gold/30'
+                          : 'bg-dark-subcard hover:bg-dark-card border-dark-border border-l-zinc-500 hover:border-gold/30'
                       }`}
                     >
                       {/* Left navigation arrow for far-left descendants */}

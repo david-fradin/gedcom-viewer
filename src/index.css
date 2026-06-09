@@ -6,38 +6,187 @@
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", monospace;
 
-  --color-gold: #C2A378;
-  --color-gold-hover: #b29368;
-  --color-dark-bg: #0A0A0C;
-  --color-dark-card: #1A1A1F;
-  --color-dark-subcard: #131318;
-  --color-dark-panel: #0F0F12;
-  --color-dark-border: #2D2D35;
-  --color-muted-text: #707078;
-  --color-dim-text: #505058;
+  /* Dynamically map our custom color utility classes to CSS variables */
+  --color-gold: var(--theme-accent);
+  --color-gold-hover: var(--theme-accent-hover);
+  --color-dark-bg: var(--theme-bg);
+  --color-dark-card: var(--theme-card);
+  --color-dark-subcard: var(--theme-subcard);
+  --color-dark-panel: var(--theme-panel);
+  --color-dark-border: var(--theme-border);
+  --color-muted-text: var(--theme-muted);
+  --color-dim-text: var(--theme-dim);
+
+  /* Dynamically map the standard grey colors used for details text in elements */
+  --color-gray-100: var(--theme-text-100);
+  --color-gray-200: var(--theme-text-200);
+  --color-gray-300: var(--theme-text-300);
+  --color-gray-400: var(--theme-text-400);
+
+  /* Safe theme-specific text utilities to prevent Tailwind default gray conflict */
+  --color-theme-text-100: var(--theme-text-100);
+  --color-theme-text-200: var(--theme-text-200);
+  --color-theme-text-300: var(--theme-text-300);
+  --color-theme-text-400: var(--theme-text-400);
+}
+
+:root {
+  /* Default: Cosmic Sophisticated */
+  --theme-accent: #C2A378;
+  --theme-accent-hover: #b29368;
+  --theme-bg: #0A0A0C;
+  --theme-card: #1A1A1F;
+  --theme-subcard: #131318;
+  --theme-panel: #0F0F12;
+  --theme-border: #2D2D35;
+  --theme-muted: #707078;
+  --theme-dim: #505058;
+
+  --theme-text-100: #F4F4F5;
+  --theme-text-200: #E4E4E7;
+  --theme-text-300: #D4D4D8;
+  --theme-text-400: #A1A1AA;
+
+  /* Gender Badges */
+  --theme-sex-m-bg: rgba(30, 58, 138, 0.45);
+  --theme-sex-m-text: #93c5fd;
+  --theme-sex-m-border: rgba(29, 78, 216, 0.3);
+  --theme-sex-f-bg: rgba(131, 24, 67, 0.45);
+  --theme-sex-f-text: #fbcfe8;
+  --theme-sex-f-border: rgba(219, 39, 119, 0.3);
+  --theme-sex-other-bg: #1A1A1F;
+  --theme-sex-other-text: #707078;
+  --theme-sex-other-border: #2D2D35;
 }
 
 body {
-  background-color: #0A0A0C;
-  color: #E0E0E0;
+  background-color: var(--theme-bg);
+  color: var(--theme-text-200);
   font-family: var(--font-serif);
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* Custom scrollbars for the dark sophisticated theme */
+/* 🪐 1. Cosmic Slate / Dark Theme */
+.theme-cosmic {
+  --theme-accent: #C2A378;
+  --theme-accent-hover: #b29368;
+  --theme-bg: #0A0A0C;
+  --theme-card: #1A1A1F;
+  --theme-subcard: #131318;
+  --theme-panel: #0F0F12;
+  --theme-border: #2D2D35;
+  --theme-muted: #707078;
+  --theme-dim: #55555F;
+
+  --theme-text-100: #F4F4F5;
+  --theme-text-200: #E4E4E7;
+  --theme-text-300: #D4D4D8;
+  --theme-text-400: #A1A1AA;
+
+  /* Gender Badges */
+  --theme-sex-m-bg: rgba(30, 58, 138, 0.45);
+  --theme-sex-m-text: #93c5fd;
+  --theme-sex-m-border: rgba(29, 78, 216, 0.3);
+  --theme-sex-f-bg: rgba(131, 24, 67, 0.45);
+  --theme-sex-f-text: #fbcfe8;
+  --theme-sex-f-border: rgba(219, 39, 119, 0.3);
+  --theme-sex-other-bg: #1A1A1F;
+  --theme-sex-other-text: #707078;
+  --theme-sex-other-border: #2D2D35;
+}
+
+/* 🌲 2. Forest Grove Theme (Vert tendre et marron) */
+.theme-forest {
+  --theme-accent: #5D4037; /* Warm Woody Brown */
+  --theme-accent-hover: #4E342E; /* Deeper Wood Brown */
+  --theme-bg: #F4F6F2; /* Soft pale tender green / tea green bg */
+  --theme-card: #FFFFFF; /* Pure White individual cards */
+  --theme-subcard: #E4ECE0; /* Soft herbal tender green */
+  --theme-panel: #D6E2CE; /* Sage green panel containers */
+  --theme-border: #A3C295; /* Beautiful pine/sage outline */
+  --theme-muted: #4B5944; /* Leaf-green medium text */
+  --theme-dim: #708569; /* Soft green-grey detail text */
+
+  --theme-text-100: #1D241A; /* Crisp deep dark green for headings */
+  --theme-text-200: #293325; /* Highly legible charcoal-green */
+  --theme-text-300: #3B4A37; /* Forest shade primary text */
+  --theme-text-400: #54684E; /* Olive shadow elements */
+
+  /* Gender Badges */
+  --theme-sex-m-bg: #E0F2FE;
+  --theme-sex-m-text: #0369A1;
+  --theme-sex-m-border: #BAE6FD;
+  --theme-sex-f-bg: #FCE7F3;
+  --theme-sex-f-text: #BE185D;
+  --theme-sex-f-border: #FBCFE8;
+  --theme-sex-other-bg: #E4ECE0;
+  --theme-sex-other-text: #4B5944;
+  --theme-sex-other-border: #A3C295;
+}
+
+/* ⚪ 3. Classic Light Theme */
+.theme-classic {
+  --theme-accent: #212529; /* Refined charcoal black */
+  --theme-accent-hover: #495057; /* Dark graphite */
+  --theme-bg: #F8F9FA; /* Off-white gallery floor */
+  --theme-card: #FFFFFF; /* High-contrast white cards with subtle border */
+  --theme-subcard: #F1F3F5; /* Ultra soft gray subcard */
+  --theme-panel: #E9ECEF; /* Soft gray panel elements */
+  --theme-border: #CED4DA; /* Silver outline frame */
+  --theme-muted: #495057; /* Deep grey */
+  --theme-dim: #868E96; /* Silver grey text for badges */
+
+  --theme-text-100: #121416; /* Clean deep black headings */
+  --theme-text-200: #212529; /* Dark charcoal */
+  --theme-text-300: #343A40; /* Graphite body text */
+  --theme-text-400: #495057; /* Soft metal text */
+
+  /* Gender Badges */
+  --theme-sex-m-bg: #E0F2FE;
+  --theme-sex-m-text: #0369A1;
+  --theme-sex-m-border: #BAE6FD;
+  --theme-sex-f-bg: #FCE7F3;
+  --theme-sex-f-text: #BE185D;
+  --theme-sex-f-border: #FBCFE8;
+  --theme-sex-other-bg: #F1F3F5;
+  --theme-sex-other-text: #495057;
+  --theme-sex-other-border: #CED4DA;
+}
+
+/* Custom styled gender badge classes */
+.sex-badge-m {
+  background-color: var(--theme-sex-m-bg);
+  color: var(--theme-sex-m-text);
+  border-color: var(--theme-sex-m-border);
+}
+
+.sex-badge-f {
+  background-color: var(--theme-sex-f-bg);
+  color: var(--theme-sex-f-text);
+  border-color: var(--theme-sex-f-border);
+}
+
+.sex-badge-other {
+  background-color: var(--theme-sex-other-bg);
+  color: var(--theme-sex-other-text);
+  border-color: var(--theme-sex-other-border);
+}
+
+/* custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #0A0A0C;
+  background: var(--theme-bg);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2D2D35;
+  background: var(--theme-border);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #C2A378;
+  background: var(--theme-accent);
 }

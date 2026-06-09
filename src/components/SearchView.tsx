@@ -93,31 +93,29 @@ export default function SearchView({ individuals, onSelectIndividual, currentFoc
                 onClick={() => onSelectIndividual(ind.id)}
                 className={`w-full text-left p-3 rounded transition-all border outline-hidden ${
                   isFocused
-                    ? 'bg-dark-card border-gold text-white shadow-xl'
-                    : 'bg-dark-subcard hover:bg-dark-card border-dark-border text-gray-200 hover:border-gold/30'
+                    ? 'bg-dark-card border-gold text-theme-text-100 shadow-xl'
+                    : 'bg-dark-subcard hover:bg-dark-card border-dark-border text-theme-text-200 hover:border-gold/30'
                 }`}
               >
                 <div className="flex items-start justify-between">
-                  <span className={`text-[12px] font-mono font-bold px-2 py-0.5 rounded shrink-0 mr-2.5 uppercase tracking-wider ${
-                    isFocused 
-                      ? 'bg-gold text-dark-bg border border-gold' 
-                      : ind.sex === 'M' 
-                        ? 'bg-blue-950/40 text-blue-300 border border-blue-900/40' 
-                        : ind.sex === 'F' 
-                          ? 'bg-pink-950/40 text-pink-300 border border-pink-900/40' 
-                          : 'bg-dark-card text-muted-text border border-dark-border'
-                  }`}>
+                  <span className={`text-[12px] font-mono font-bold px-2 py-0.5 rounded shrink-0 mr-2.5 uppercase tracking-wider border select-none ${
+                    ind.sex === 'M' 
+                      ? 'sex-badge-m' 
+                      : ind.sex === 'F' 
+                        ? 'sex-badge-f' 
+                        : 'sex-badge-other'
+                  } ${isFocused ? 'ring-1 ring-gold' : ''}`}>
                     {ind.sex === 'M' ? '♂' : ind.sex === 'F' ? '♀' : '•'}
                   </span>
                   <div className="flex-1 min-w-0">
-                    <h4 className="font-serif font-light text-sm truncate tracking-wide">
+                    <h4 className={`font-serif font-light text-sm truncate tracking-wide ${isFocused ? 'text-theme-text-100' : 'text-theme-text-200'}`}>
                       {ind.givenName} <span className="uppercase font-medium text-gold">{ind.surname}</span>
                     </h4>
                   </div>
                 </div>
 
                 {/* Subtitle details */}
-                <div className={`mt-2.5 text-[11px] font-sans space-y-1 ${isFocused ? 'text-gray-300' : 'text-muted-text'}`}>
+                <div className={`mt-2.5 text-[11px] font-sans space-y-1 ${isFocused ? 'text-theme-text-300' : 'text-muted-text'}`}>
                   {/* Birth */}
                   {(ind.birthDate || ind.birthPlace) && (
                     <div className="flex items-center space-x-1.5 truncate">

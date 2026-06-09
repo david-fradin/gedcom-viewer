@@ -63,22 +63,16 @@ export default function SidebarDetails({
     .filter(Boolean);
 
   return (
-    <div className="w-96 bg-[#111115]/97 backdrop-blur-md border-l border-dark-border h-full flex flex-col shadow-2xl z-20 shrink-0 font-serif overflow-hidden animate-in slide-in-from-right duration-250" id="sidebar-details-root">
+    <div className="w-96 bg-dark-panel/97 backdrop-blur-md border-l border-dark-border h-full flex flex-col shadow-2xl z-20 shrink-0 font-serif overflow-hidden animate-in slide-in-from-right duration-250" id="sidebar-details-root">
       {/* Header */}
       <div className="relative px-5 py-3.5 border-b border-dark-border flex items-center justify-between bg-dark-subcard/40 shrink-0">
-        <div className="flex flex-col min-w-0 pr-2">
-          <div className="flex items-center space-x-2">
-            <span className={`inline-flex items-center px-2.5 py-0.5 rounded font-mono text-[14px] leading-none font-bold ${
-              individual.sex === 'M'
-                ? 'bg-blue-950/45 text-blue-300 border border-blue-900/30'
-                : individual.sex === 'F'
-                  ? 'bg-pink-950/45 text-pink-300 border border-pink-900/30'
-                  : 'bg-dark-card text-muted-text border border-dark-border'
-            }`}>
-              {individual.sex === 'M' ? '♂' : individual.sex === 'F' ? '♀' : '•'}
-            </span>
-          </div>
-          <h2 className="text-base font-light text-gray-100 leading-tight mt-2 flex items-center flex-wrap gap-x-1.5 min-w-0">
+        <div className="flex items-center space-x-2.5 min-w-0 pr-2">
+          <span className={`inline-flex items-center px-2 py-0.5 rounded font-mono text-[14px] leading-none font-bold border select-none shrink-0 ${
+            individual.sex === 'M' ? 'sex-badge-m' : individual.sex === 'F' ? 'sex-badge-f' : 'sex-badge-other'
+          }`}>
+            {individual.sex === 'M' ? '♂' : individual.sex === 'F' ? '♀' : '•'}
+          </span>
+          <h2 className="text-base font-light text-theme-text-100 leading-tight flex items-center flex-wrap gap-x-1.5 min-w-0">
             <span className="font-serif font-light">{individual.givenName}</span>
             <span className="uppercase tracking-wide text-gold font-medium">{individual.surname}</span>
           </h2>
@@ -107,10 +101,10 @@ export default function SidebarDetails({
                 <button
                   id="father-link"
                   onClick={() => onSelectIndividual(father.id)}
-                  className="text-left p-2 bg-dark-subcard hover:bg-dark-card rounded border border-dark-border text-xs text-gray-200 transition-colors cursor-pointer truncate"
+                  className="text-left p-2 bg-dark-subcard hover:bg-dark-card rounded border border-dark-border text-xs text-theme-text-200 transition-colors cursor-pointer truncate"
                 >
                   <span className="text-[9px] font-bold text-blue-400 block uppercase tracking-wide">Père</span>
-                  <p className="font-serif font-light text-[12px] truncate mt-0.5 text-gray-100">{father.givenName} {father.surname}</p>
+                  <p className="font-serif font-light text-[12px] truncate mt-0.5 text-theme-text-100">{father.givenName} {father.surname}</p>
                 </button>
               ) : (
                 <div className="p-2 bg-dark-subcard/40 border border-dark-border/60 rounded text-xs text-dim-text">
@@ -123,10 +117,10 @@ export default function SidebarDetails({
                 <button
                   id="mother-link"
                   onClick={() => onSelectIndividual(mother.id)}
-                  className="text-left p-2 bg-dark-subcard hover:bg-dark-card rounded border border-dark-border text-xs text-gray-200 transition-colors cursor-pointer truncate"
+                  className="text-left p-2 bg-dark-subcard hover:bg-dark-card rounded border border-dark-border text-xs text-theme-text-200 transition-colors cursor-pointer truncate"
                 >
                   <span className="text-[9px] font-bold text-pink-400 block uppercase tracking-wide">Mère</span>
-                  <p className="font-serif font-light text-[12px] truncate mt-0.5 text-gray-100">{mother.givenName} {mother.surname}</p>
+                  <p className="font-serif font-light text-[12px] truncate mt-0.5 text-theme-text-100">{mother.givenName} {mother.surname}</p>
                 </button>
               ) : (
                 <div className="p-2 bg-dark-subcard/40 border border-dark-border/60 rounded text-xs text-dim-text">
@@ -152,7 +146,7 @@ export default function SidebarDetails({
                     onClick={() => onSelectIndividual(sib.id)}
                     className="w-full text-left text-xs hover:bg-dark-card p-1.5 rounded flex items-center justify-between transition-all border border-transparent hover:border-gold/20 font-sans cursor-pointer"
                   >
-                    <span className="font-light font-serif text-[12px] truncate text-gray-200">
+                    <span className="font-light font-serif text-[12px] truncate text-theme-text-200 font-serif">
                       {sib.sex === 'M' ? '👦' : sib.sex === 'F' ? '👧' : '👤'} {sib.givenName} {sib.surname}
                     </span>
                     <ChevronRight className="h-3 w-3 text-dim-text shrink-0" />
